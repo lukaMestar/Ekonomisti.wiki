@@ -2,7 +2,7 @@
 
 # Sveučilište u Zagrebu
 # Fakultet elektrotehnike i računarstva 
-# Ekonomija sad
+# Ekonomisti
 * Tim:<TG11.1> 
 * Ime tima: Ekonomisti
 * Nastavnik: Vlado Sruk
