@@ -6,3 +6,4 @@ Kontinuirano osvježavanje Popisati sve reference i literaturu koja je pomogla p
 4. I. Marsic, Software engineering book“, Department of Electrical and Computer Engineering, Rutgers University, [http://www.ece.rutgers.edu/˜marsic/](http://www.ece.rutgers.edu/%CB%9Cmarsic/) books/SE
 5. The Unified Modeling Language, https://www.uml-diagrams.org/
 6. Astah Community, http://astah.net/editions/uml-new
+7. GeeksforGeeks, https://www.geeksforgeeks.org/
