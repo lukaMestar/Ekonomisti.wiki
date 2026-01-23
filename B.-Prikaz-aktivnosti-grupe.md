@@ -46,6 +46,31 @@
 
 # Tablica aktivnosti
 
+* Dokumentacija
+  * Opis projektnog zadatka: N. Mišić(3h)
+  * Analiza zahtjeva: N. Mišić(2h), L. Meštrović(2h)
+  * Specifikacija zahtjeva sustava: L. Meštrović(2h), Š. Čović(1h), V. Ivanković(3h), N. Mišić(5h), I. Lovrinović(2h), L. Salopek(2h)
+  * Arhitektura sustava: L. Meštrović(2h), Š. Čović(1h), V. Ivanković(2h), N. Mišić(2h), I. Lovrinović(1h)
+  * Baza podataka: N. Mišić(3h)
+  * Arhitektura komponenata i razmještaja: I. Lovrinović(2h)
+  * Ispitivanje programskog rješenja: Š. Čović(6h)
+  * Tehnologije za implementaciju aplikacije: Š. Čović(1h)
+  * Upute za puštanje u pogon: Š. Čović(1h), L. Meštrović(1h)
+  * Zaključak i budući rad: Š. Čović(1h)
+  * Popis literature: Š. Čović(0.5h)
+  * Prikaz aktivnosti grupe: Š. Čović(2h)
+* Izrada aplikacije:
+  * spajanje s bazom podataka: V. Ivanković(3h), L. Meštrović(3h)
+  * baza podataka: N. MIšić(3h)
+  * frontend home page za sve usere: L. Salopek(3h)
+  * frontend login page: L. Salopek(2h) 
+  * frontend računovođa: Š. Čović(2h)
+  * frontend admin: L. Meštrović(2h)
+  * funkcionalnosti računovođe: I. Lovrinović(2h), V. Ivanković(2h), N. MIšić(2h)
+  * funkcionalnosti klijenta: L. Salopek(3h)
+* Testiranje:
+  * razvoj testova: Š. Čović(4h)
+
 # Dijagram pregleda promjena
 ![alt](https://github.com/user-attachments/assets/4f0be82b-e26f-4e1d-8942-c3f67a076dca)
 
