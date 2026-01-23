@@ -7,3 +7,5 @@ Kontinuirano osvježavanje Popisati sve reference i literaturu koja je pomogla p
 5. The Unified Modeling Language, https://www.uml-diagrams.org/
 6. Astah Community, http://astah.net/editions/uml-new
 7. GeeksforGeeks, https://www.geeksforgeeks.org/
+8. Silberschatz, "Database System Concepts"
+9. Alex Banks & Eve Porcello, "Learning React"
