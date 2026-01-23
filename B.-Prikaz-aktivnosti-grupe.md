@@ -68,6 +68,7 @@
   * frontend admin: L. Meštrović(2h)
   * funkcionalnosti računovođe: I. Lovrinović(2h), V. Ivanković(2h), N. MIšić(2h)
   * funkcionalnosti klijenta: L. Salopek(3h)
+  * funkcionalnosti admina: L. Meštrović(3h)
 * Testiranje:
   * razvoj testova: Š. Čović(4h)
 
@@ -84,13 +85,13 @@ Slike 12.1 i 12.2: Dijagrami pregleda promjena
 Zaključno
 Projekt nam je omogućio savladavanje cijelog razvojnog ciklusa, od dizajna baze do automatiziranog testiranja. Najveća naučena lekcija je da uspjeh projekta ovisi o ranoj integraciji komponenti i stalnoj komunikaciji tima, što nam je omogućilo da tehničke prepreke pretvorimo u funkcionalna rješenja.
 
-* Izazov: Konflikti u ažuriranju aplikacije.
+* Izazov: Konflikti u ažuriranju aplikacije
   * Rješenje: Uvedena je praksa čestog povlačenja promjena (git pull) i komunikacije prije dodavanja novih zavisnosti kako bi se promjene sinkronizirale na vrijeme.
 
-* Izazov: Razvoj frontenda bi stao jer određeni API endpoint na backendu još nije bio gotov.
+* Izazov: Razvoj frontenda bi stao jer određeni API endpoint na backendu još nije bio gotov
   * Rješenje: Članovi tima su počeli koristiti Mock podatke (lažne podatke) na frontendu kako bi mogli nastaviti s dizajnom sučelja dok se prava logika na backendu ne dovrši.
 
-* Izazov: Konflikti s postojećim Chrome profilima uzrokovali su pad testova.
+* Izazov: Konflikti s postojećim Chrome profilima uzrokovali su pad testova
   * Rješenje: Implementirano obavezno gašenje svih instanci preglednika i optimizacija drivera za izolirani rad.
 
 
