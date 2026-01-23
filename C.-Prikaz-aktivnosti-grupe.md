@@ -75,7 +75,7 @@
 # Dijagram pregleda promjena
 ![alt](https://github.com/user-attachments/assets/4f0be82b-e26f-4e1d-8942-c3f67a076dca)
 
-![alt](https://github.com/user-attachments/assets/18dc3990-0603-49e4-a1a3-61ced0dcd9af)
+![alt](https://github.com/user-attachments/assets/b99afc37-8dd6-4553-92bf-8cf46ee1ecdd)
 
 Slike 12.1 i 12.2: Dijagrami pregleda promjena
 
