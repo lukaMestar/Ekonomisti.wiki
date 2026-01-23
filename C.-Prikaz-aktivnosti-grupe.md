@@ -69,8 +69,11 @@
   * funkcionalnosti računovođe: I. Lovrinović(2h), V. Ivanković(2h), N. MIšić(2h)
   * funkcionalnosti klijenta: L. Salopek(3h)
   * funkcionalnosti admina: L. Meštrović(3h)
+
 * Testiranje:
   * razvoj testova: Š. Čović(4h)
+* Puštanje aplikacije u pogon
+  *Priprema za pogon L.Meštrović(4h)
 
 # Dijagram pregleda promjena
 ![alt](https://github.com/user-attachments/assets/4f0be82b-e26f-4e1d-8942-c3f67a076dca)
