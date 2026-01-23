@@ -15,7 +15,7 @@
 | 0.7 | Ažurirana analiza zahtjeva| Natali Mišić| 12.11.2025    |
 | 0.8 | Ažurirani dijagrami obrazaca uporabe| Natali Mišić| 14.11.2025    |
 | 0.81 | Ažurirana arhitektura komponenata i razmještaja| Natali Mišić | 14.11.2025    |
-| 1 | Prva revizja |Luka Meštrović| 14.11.2025    |
+| 1 | Prva revizija |Luka Meštrović| 14.11.2025    |
 | 1.1 | Ispitivanje programskog rješenja |Šimun Čović| 20.1.2026    |
 | 1.2 | Tehnologije za implementaciju |Šimun Čović| 20.1.2026    |
 | 1.3 | Upute za puštanje u rad |Šimun Čović| 21.1.2026    |
