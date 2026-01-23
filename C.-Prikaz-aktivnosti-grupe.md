@@ -74,7 +74,7 @@
   * razvoj testova: Š. Čović(4h)
 
 * Puštanje aplikacije u pogon:
-  * Priprema za pogon L.Meštrović(4h)
+  * Postavljenje aplikacije: L. Meštrović(4h)
 
 # Dijagram pregleda promjena
 ![alt](https://github.com/user-attachments/assets/4f0be82b-e26f-4e1d-8942-c3f67a076dca)
